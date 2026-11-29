@@ -1,0 +1,27 @@
+# Local configuration and credentials
+config.local.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Business data and generated files
+data/
+templates/
+work/
+output/
+logs/
+*.csv
+*.xlsx
+*.xlsm
+*.xlsb
+*.xls
+*.log
+~$*
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/

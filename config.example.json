@@ -1,0 +1,89 @@
+{
+  "purchase_orders": {
+    "csv": "data/purchase_orders.csv",
+    "template": "templates/purchase_orders.xlsx",
+    "working": "work/purchase_orders.xlsx",
+    "output": "output/purchase_orders.xlsx",
+    "sheet": "Orders",
+    "table": "OrdersTable",
+    "data_start_row": 3,
+    "formula_columns": 1,
+    "text_columns": [
+      "Order ID",
+      "Item ID",
+      "Supplier"
+    ],
+    "filter_field": "Action",
+    "filter_values": [
+      "Review",
+      "Hold"
+    ]
+  },
+  "receipt_spend": {
+    "csv": "data/receipt_spend.csv",
+    "template": "templates/receipt_spend.xlsx",
+    "working": "work/receipt_spend.xlsx",
+    "output": "output/receipt_spend.xlsx",
+    "sheet": "Receipts",
+    "table": "ReceiptsTable",
+    "data_start_row": 2,
+    "formula_columns": 1,
+    "text_columns": [
+      "Receipt ID",
+      "Item ID",
+      "Supplier"
+    ],
+    "supplier_field": "Supplier",
+    "value_field": "Sum of Amount",
+    "top_n": 10
+  },
+  "material_trend": {
+    "csv": "data/materials.csv",
+    "template": "templates/materials.xlsb",
+    "working": "work/materials.xlsb",
+    "output": "output/materials.xlsb",
+    "sheet": "Materials",
+    "table": "MaterialsTable",
+    "data_start_row": 3,
+    "primary_columns": 4,
+    "extra_target_column": 7,
+    "table_width": 7,
+    "formula_start_column": 5,
+    "formula_columns": 2,
+    "text_columns": [
+      "Item ID",
+      "Supplier"
+    ],
+    "summary_sheet": "Summary",
+    "trend_sheet": "Trend",
+    "trend_blocks": [
+      {
+        "source_range": "B4:B6",
+        "target_row": 2
+      },
+      {
+        "source_range": "C4:C6",
+        "target_row": 8
+      }
+    ]
+  },
+  "forecast": {
+    "csv": "data/forecast.csv",
+    "template": "templates/forecast.xlsx",
+    "working": "work/forecast.xlsx",
+    "output": "output/forecast.xlsx",
+    "sheet": "Forecast",
+    "table": "ForecastTable",
+    "data_start_row": 3,
+    "text_columns": [
+      "Item ID",
+      "Supplier"
+    ],
+    "formula_start": "E",
+    "formula_end": "F",
+    "summary_sheet": "Weekly Summary",
+    "weekly_source": "B2:D2",
+    "previous_week": "E6:E8",
+    "current_week": "F6:F8"
+  }
+}
